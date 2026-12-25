@@ -1,0 +1,6 @@
+{
+  "name": "WTM Custom Floating Sight",
+  "description": "Customizable tank gunsight reticle floating overlay with movable toggle button, vector editor, PNG/JPG/WEBP image import, and preset management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">WTM Custom Floating Sight</string>
+    <string name="app_short_title">WTM SIGHT</string>
+    <string name="nav_sight">Sight</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_presets">Presets</string>
+
+    <!-- Overlay & Service -->
+    <string name="notification_channel_name">Floating Sight Overlay</string>
+    <string name="notification_channel_desc">Controls for the active floating gunsight overlay and toggle button.</string>
+    <string name="notification_title">WTM Floating Sight Active</string>
+    <string name="notification_text_on">Sight ON — %1$s</string>
+    <string name="notification_text_off">Sight OFF — %1$s</string>
+    <string name="notification_action_toggle_on">Turn Sight ON</string>
+    <string name="notification_action_toggle_off">Turn Sight OFF</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <string name="sight_on">SIGHT ON</string>
+    <string name="sight_off">SIGHT OFF</string>
+    <string name="overlay_start">Start Floating Overlay</string>
+    <string name="overlay_stop">Stop Floating Overlay</string>
+    <string name="overlay_running">Overlay Active</string>
+    <string name="overlay_stopped">Overlay Idle</string>
+    <string name="permission_needed_title">Overlay Permission Required</string>
+    <string name="permission_needed_desc">Enable Display over other apps so the transparent gunsight and movable toggle button can appear above War Thunder Mobile.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="permission_granted">Overlay permission ready</string>
+    <string name="independent_control_note">Independent floating toggle — does not press or replace War Thunder Mobile’s native sighting button.</string>
+    <string name="touch_passthrough_badge">Touch Pass-Through</string>
+    <string name="reset_button_pos">Reset Button Pos</string>
+    <string name="toggle_button_size">Toggle Button Size</string>
+
+    <!-- Editor -->
+    <string name="editor_color">Reticle Color</string>
+    <string name="editor_opacity">Opacity</string>
+    <string name="editor_thickness">Line Thickness</string>
+    <string name="editor_size">Reticle Size</string>
+    <string name="editor_center_dot">Center Dot</string>
+    <string name="editor_dot_size">Dot Size</string>
+    <string name="editor_range_markings">Range Markings</string>
+    <string name="editor_windage">Windage Scale</string>
+    <string name="editor_offset_x">Horizontal Offset (X)</string>
+    <string name="editor_offset_y">Vertical Offset (Y)</string>
+    <string name="editor_reset_offset">Center Sight</string>
+    <string name="editor_style">Sight Geometry</string>
+    <string name="editor_image_section">Custom Image Reticle</string>
+    <string name="editor_import_gallery">Photo Picker</string>
+    <string name="editor_import_files">Files (PNG/WEBP)</string>
+    <string name="editor_image_hint">Supports transparent PNG, JPG, and WEBP. Adjust scale, offset, and opacity for perfect alignment.</string>
+    <string name="editor_remove_image">Clear Image</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="save_as_new">Save as New</string>
+    <string name="image_import_failed">Could not import selected image. Try a PNG, JPG, or WEBP file.</string>
+    <string name="image_imported">Image imported as active reticle</string>
+
+    <!-- Presets -->
+    <string name="presets_builtin">Built-In Optics</string>
+    <string name="presets_custom">Custom Sights</string>
+    <string name="presets_empty_custom_title">No Custom Sights Yet</string>
+    <string name="presets_empty_custom_desc">Customize any reticle or import a transparent PNG in the Editor, then tap Save as New.</string>
+    <string name="presets_new_custom">New Custom</string>
+    <string name="preset_active">ACTIVE</string>
+    <string name="preset_rename">Rename</string>
+    <string name="preset_duplicate">Duplicate</string>
+    <string name="preset_delete">Delete</string>
+    <string name="dialog_save_title">Save Custom Sight</string>
+    <string name="dialog_rename_title">Rename Preset</string>
+    <string name="dialog_delete_title">Delete Preset?</string>
+    <string name="dialog_delete_desc">“%1$s” will be permanently removed from your saved sights.</string>
+    <string name="dialog_name_label">Sight Name</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_confirm_delete">Delete</string>
+    <string name="dialog_name_error">Enter a name (1–28 characters)</string>
+
+    <!-- Backdrop modes -->
+    <string name="backdrop_range">Range</string>
+    <string name="backdrop_dark">Night</string>
+    <string name="backdrop_sky">Sky</string>
+    <string name="backdrop_grid">Grid</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_preview_backdrop">Tank gunnery range preview backdrop</string>
+    <string name="cd_reticle_preview">Live gunsight reticle preview</string>
+    <string name="cd_preset_thumb">Preset reticle thumbnail</string>
+    <string name="cd_more_options">Preset options</string>
+    <string name="cd_color_swatch">Select reticle color %1$s</string>
+    <string name="cd_active_check">Active preset</string>
+</resources>
